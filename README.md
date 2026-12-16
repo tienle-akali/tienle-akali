@@ -1,12 +1,12 @@
 <!-- Banner Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=170&ion=header&text=Tien%20Le&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Frontend%20Engineer&descAlignY=58" alt="Tien Le Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=170&section=header&text=Tien%20Le&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Frontend%20Engineer&descAlignY=58" alt="Tien Le Banner" />
 </div>
 
 <!-- Typing SVG -->
 <div align="center">
   <a href="https://tienle.io.vn">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&er=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Tien+Le+(tienle-akali)+%F0%9F%91%8B;Frontend+Engineer+%7C+9%2B+Years+Exp;Crafting+fast%2C+scalable+UIs+with+Next.js+%26+TypeScript" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Tien+Le+(tienle-akali)+%F0%9F%91%8B;Frontend+Engineer+%7C+9%2B+Years+Exp;Crafting+fast%2C+scalable+UIs+with+Next.js+%26+TypeScript" alt="Typing SVG" />
   </a>
 </div>
 
@@ -22,6 +22,12 @@
 ---
 
 ### 🛠️ Tech Stack
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,php,html,css,scss,tailwind,mui,bootstrap,redux,vite,vitest,mysql,postgres,supabase,redis,prisma,docker,git,vercel,cloudflare,figma,ps,ai,wordpress,pnpm" alt="Tech Stack Icons" />
+  </a>
+</p>
 
 **Core & Frameworks**
 <p>

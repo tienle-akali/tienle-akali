@@ -1,12 +1,12 @@
 <!-- Banner Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=170§ion=header&text=Tien%20Le&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Senior%20Frontend%20Developer&descAlignY=58" alt="Tien Le Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=170&ion=header&text=Tien%20Le&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Frontend%20Engineer&descAlignY=58" alt="Tien Le Banner" />
 </div>
 
 <!-- Typing SVG -->
 <div align="center">
   <a href="https://tienle.io.vn">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8¢er=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Tien+Le+(tienle-akali)+%F0%9F%91%8B;Senior+Frontend+Developer+%7C+9%2B+Years+Exp;Crafting+fast%2C+scalable+UIs+with+Next.js+%26+TypeScript" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&er=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Tien+Le+(tienle-akali)+%F0%9F%91%8B;Frontend+Engineer+%7C+9%2B+Years+Exp;Crafting+fast%2C+scalable+UIs+with+Next.js+%26+TypeScript" alt="Typing SVG" />
   </a>
 </div>
 
@@ -14,7 +14,7 @@
 
 ### 👨‍💻 About Me
 
-- 🔭 **Senior Frontend Developer** with **9+ years of experience** building modern, scalable, and high-performance web applications.
+- 🔭 **Frontend Engineer** with **9+ years of experience** building modern, scalable, and high-performance web applications.
 - 🌱 Passionate about **Web Performance**, **Design Systems**, **Component Architecture**, and AI-assisted development workflows.
 - ✍️ Sharing frontend insights, architecture patterns, and productivity tips on my blog: **[tiendevblog.wordpress.com](https://tiendevblog.wordpress.com)**
 - 🌐 Explore my featured projects and work experience at: **[tienle.io.vn](https://tienle.io.vn)**

@@ -110,7 +110,7 @@
   <a href="https://tiendevblog.wordpress.com" target="_blank">
     <img src="https://img.shields.io/badge/Tech_Blog-WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Blog" />
   </a>
-  <a href="mailto:your-email@gmail.com">
+  <a href="mailto:tien4work@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
